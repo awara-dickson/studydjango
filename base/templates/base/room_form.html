@@ -25,7 +25,7 @@
               <label for="room_topic">Room Name</label>
               <input required type="text" name="topic" list="topic-list">
               <datalist id="topic-list">
-                <select id="room-topic">
+                <select id="room_topic">
                   {% for topic in topics %}
                   <option value="{{topic.name}}">{{topic.name}}</option>
                   {% endfor %}
